@@ -1,0 +1,8 @@
+version: 1.0.0
+name: voteProposal
+description: Users can vote on a proposal
+inputs:
+  - proposalId: uint256
+  - vote: bool
+  - amount: uint256
+

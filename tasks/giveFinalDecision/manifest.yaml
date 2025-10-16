@@ -1,0 +1,7 @@
+version: 1.0.0
+name: giveFinalDecision
+description: Only governance accounts can call this function to give the final decision on a proposal
+inputs:
+  - proposalId: uint256
+  - decision: bool
+

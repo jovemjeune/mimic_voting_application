@@ -1,0 +1,11 @@
+version: 1.0.0
+name: createProposal
+description: Create a governance proposal on Optimism. Voting lasts 24 hours from creation. No payment required.
+inputs:
+  - proposalId: uint256
+  - description: string
+  - data:
+      type: bytes
+      optional: true
+  - createdAt: uint256  # Timestamp when proposal is created
+

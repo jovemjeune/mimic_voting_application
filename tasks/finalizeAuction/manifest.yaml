@@ -1,0 +1,13 @@
+version: 1.0.0
+name: finalizeAuction
+description: Finalize NFT auction after 24 hours. Transfer NFT to winner and payment to seller.
+inputs:
+  - nftId: uint256
+  - winner: address
+  - finalPrice: uint256
+
+
+
+
+
+

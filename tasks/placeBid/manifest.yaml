@@ -1,0 +1,8 @@
+version: 1.0.0
+name: placeBid
+description: Place a bid on an NFT auction. Bid amount is locked until outbid or auction ends. Previous bidder is refunded automatically.
+inputs:
+  - nftId: uint256
+  - bidAmount: uint256  # Bid amount in wei (locked until outbid)
+  - bidder: address  # Bidder's address
+  - value: uint256  # Actual ETH sent with bid (must equal bidAmount)

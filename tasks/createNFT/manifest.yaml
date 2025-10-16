@@ -1,0 +1,8 @@
+version: 1.0.0
+name: createNFT
+description: Create and list an NFT for auction on Arbitrum. Requires 0.001 ETH payment. Auction lasts 24 hours.
+inputs:
+  - nftId: uint256
+  - initialPrice: uint256  # Initial auction price in wei
+  - metadata: string  # NFT metadata URI
+  - value: uint256  # Required payment: 0.001 ETH (1000000000000000 wei)

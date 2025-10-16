@@ -1,0 +1,8 @@
+version: 1.0.0
+name: executeProposal
+description: Only governance accounts can call this function to execute a proposal
+inputs:
+  - proposalId: uint256
+  - data: bytes
+  - fee: uint256
+
